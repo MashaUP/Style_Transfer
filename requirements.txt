@@ -1,0 +1,7 @@
+torch
+numpy
+pandas
+tqdm
+
+# Optional: export the generated notes to MIDI
+pretty_midi

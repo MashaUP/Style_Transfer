@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+.ipynb_checkpoints/
+.DS_Store
+
+# Weights stay out of the repository, except the one the README uses
+*.pt
+!diffusion_v2/checkpoints/diffusion_local_corrected.pt
