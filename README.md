@@ -55,7 +55,7 @@ The second one is legal, even plausible for the metric, and unlistenable. Also, 
 | [`diffusion_v2/test/`](diffusion_v2/test) | Decoder experiments and diagnostics |
 | [`Diffusion_Transformer/`](Diffusion_Transformer) | The Transformer: inference script and Kaggle notebook |
 | [`utility/`](utility) | Official package of the hackathon: data, metric, submission format |
-| [`outputs/submission.csv`](outputs/submission.csv) | Last submission (Transformer). The U-Net one is in the [commit of 3 June](https://github.com/MashaUP/GenAI_Hackathon/blob/e843f818bcdbf829d3676af99eccb17bdf3f7653/outputs/submission.csv) |
+| [`outputs/submission.csv`](outputs/submission.csv) | Last submission, made by the Transformer |
 
 ## Run it
 
